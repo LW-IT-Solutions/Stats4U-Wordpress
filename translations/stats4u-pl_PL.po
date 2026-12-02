@@ -65,7 +65,7 @@ msgstr "Używa kategorii „%s” Twojego narzędzia do zgód. Zmień ją tylko 
 
 #: stats4u.php:1535
 msgid "Stats4U Visitor Counter"
-msgstr "Stats4U Licznik odwiedzin"
+msgstr "Licznik odwiedzin Stats4U"
 
 #. translators: %s: name of a consent tool
 #: stats4u.php:1578
@@ -551,15 +551,15 @@ msgstr "https://www.stats4u.net/"
 
 #: shop.php:86
 msgid "Sorry, you are not allowed to manage options for this site."
-msgstr "Niestety brak uprawnień do zarządzania opcjami tej witryny."
+msgstr "Niestety, nie masz uprawnień do zarządzania opcjami tej witryny."
 
 #: shop.php:188
 msgid "Reporting on, needs attention"
-msgstr "Zgłaszanie włączone, wymaga uwagi"
+msgstr "Raportowanie włączone, wymaga uwagi"
 
 #: shop.php:188
 msgid "Reporting on"
-msgstr "Zgłaszanie włączone"
+msgstr "Raportowanie włączone"
 
 #: shop.php:190
 msgid "Waiting for WooCommerce"
@@ -567,11 +567,11 @@ msgstr "Oczekuje na WooCommerce"
 
 #: shop.php:192
 msgid "Reporting off"
-msgstr "Zgłaszanie wyłączone"
+msgstr "Raportowanie wyłączone"
 
 #: shop.php:221
 msgid "Reporting"
-msgstr "Zgłaszanie"
+msgstr "Raportowanie"
 
 #: shop.php:221
 msgid "On"
@@ -594,7 +594,7 @@ msgstr "Brak"
 #: shop.php:223
 #: shop.php:250
 msgid "Failed reports"
-msgstr "Nieudane zgłoszenia"
+msgstr "Nieudane raporty"
 
 #: shop.php:224
 #: shop.php:257
@@ -603,11 +603,11 @@ msgstr "Niewysłane"
 
 #: shop.php:235
 msgid "Enable shop reporting in your Stats4U owner link, create a shop secret and enter it here. When reporting is on, your server sends confirmed payments and refunds to stats4u.net under your counter number: paid and refunded amount, currency, payment time and a keyed (pseudonymous) order reference. No customer details and no product details are sent."
-msgstr "Należy włączyć raportowanie sklepu w linku właściciela Stats4U, utworzyć sekret sklepu i wpisać go tutaj. Gdy raportowanie jest włączone, serwer wysyła do stats4u.net pod numerem licznika potwierdzone płatności i zwroty: zapłaconą i zwróconą kwotę, walutę, czas płatności i kluczowany (pseudonimowy) identyfikator zamówienia. Dane klientów i produktów nie są wysyłane."
+msgstr "Włącz raportowanie sklepu w linku właściciela Stats4U, utwórz sekret sklepu i wpisz go tutaj. Gdy raportowanie jest włączone, Twój serwer wysyła do stats4u.net pod numerem licznika potwierdzone płatności i zwroty: zapłaconą i zwróconą kwotę, walutę, czas płatności i kluczowany (pseudonimowy) identyfikator zamówienia. Dane klientów i produktów nie są wysyłane."
 
 #: shop.php:238
 msgid "Shop reporting"
-msgstr "Zgłaszanie ze sklepu"
+msgstr "Raportowanie sklepu"
 
 #. translators: %s: list of currency codes
 #: shop.php:261
@@ -626,7 +626,7 @@ msgstr "Wyczyść tę listę"
 
 #: shop.php:287
 msgid "report failed, retried automatically"
-msgstr "zgłoszenie nieudane, ponawiane automatycznie"
+msgstr "raport nieudany, ponawiany automatycznie"
 
 #: shop.php:288
 msgid "currency not supported"
@@ -666,7 +666,7 @@ msgstr "Kluczowany identyfikator zamówienia (pseudonimowy)"
 
 #: shop.php:409
 msgid "What a report contains"
-msgstr "Co zawiera zgłoszenie"
+msgstr "Co zawiera raport"
 
 #: shop.php:411
 msgid "Confirmed payment or refund"
@@ -674,11 +674,11 @@ msgstr "Potwierdzona płatność lub zwrot"
 
 #: shop.php:411
 msgid "in WooCommerce, only with reporting switched on"
-msgstr "w WooCommerce, tylko przy włączonym zgłaszaniu"
+msgstr "w WooCommerce, tylko przy włączonym raportowaniu"
 
 #: shop.php:412
 msgid "Your server signs the report"
-msgstr "Serwer witryny podpisuje zgłoszenie"
+msgstr "Serwer witryny podpisuje raport"
 
 #: shop.php:412
 msgid "with the shop secret"
@@ -710,7 +710,7 @@ msgstr "Podgląd licznika Stats4U"
 #: stats4u.php:773
 #: stats4u.php:1453
 msgid "The preview image could not be loaded from stats4u.net. The counter on your site is not affected."
-msgstr "Nie udało się załadować obrazu podglądu ze stats4u.net. Nie ma to wpływu na licznik w witrynie."
+msgstr "Nie udało się wczytać obrazu podglądu ze stats4u.net. Nie ma to wpływu na licznik w witrynie."
 
 #: stats4u.php:776
 msgid "Set up the counter"
@@ -722,7 +722,7 @@ msgstr "Skopiowano"
 
 #: stats4u.php:1455
 msgid "Copying failed. The text is selected; press Ctrl+C to copy it."
-msgstr "Kopiowanie nie powiodło się. Tekst jest zaznaczony; Ctrl+C go skopiuje."
+msgstr "Kopiowanie nie powiodło się. Tekst jest zaznaczony – naciśnij Ctrl+C, aby go skopiować."
 
 #. translators: 1: number of characters typed, 2: maximum number of characters
 #: stats4u.php:1457
@@ -734,7 +734,7 @@ msgstr "%1$s z %2$s znaków"
 #: stats4u.php:1485
 #, php-format
 msgid "Request a new counter number? It replaces counter %s in the code below and is used as soon as you save."
-msgstr "Poprosić o nowy numer licznika? Zastąpi on licznik %s w kodzie poniżej i obowiązuje od zapisania."
+msgstr "Poprosić o nowy numer licznika? Zastąpi on licznik %s w kodzie poniżej i zacznie obowiązywać po zapisaniu."
 
 #: stats4u.php:1627
 msgid "(needs attention)"
@@ -750,7 +750,7 @@ msgstr "w stopce"
 
 #: stats4u.php:2067
 msgid "end of the page"
-msgstr "koniec strony"
+msgstr "na końcu strony"
 
 #: stats4u.php:2067
 msgid "below the content"
@@ -758,11 +758,11 @@ msgstr "pod treścią"
 
 #: stats4u.php:2068
 msgid "bottom right corner"
-msgstr "prawy dolny róg"
+msgstr "w prawym dolnym rogu"
 
 #: stats4u.php:2068
 msgid "bottom left corner"
-msgstr "lewy dolny róg"
+msgstr "w lewym dolnym rogu"
 
 #: stats4u.php:2069
 msgid "block or shortcode only"
@@ -782,11 +782,11 @@ msgstr "Wyświetlany:"
 
 #: stats4u.php:1687
 msgid "Loads:"
-msgstr "Ładuje się:"
+msgstr "Wczytuje się:"
 
 #: stats4u.php:1688
 msgid "Counts:"
-msgstr "Liczy:"
+msgstr "Zliczanie:"
 
 #: stats4u.php:1691
 msgid "Current settings"
@@ -824,17 +824,17 @@ msgstr "Wykonano %1$d z %2$d ponowień, %3$s"
 
 #: shop.php:352
 msgid "No more automatic retries - use \"Retry failed reports\"."
-msgstr "Brak kolejnych automatycznych ponowień - można użyć „Retry failed reports”."
+msgstr "Brak kolejnych automatycznych ponowień – użyj przycisku „Ponów wysyłanie nieudanych raportów”."
 
 #. translators: 1: number of retries made, 2: maximum number of retries
 #: shop.php:355
 #, php-format
 msgid "%1$d of %2$d retries made, none scheduled - use \"Retry failed reports\"."
-msgstr "Wykonano %1$d z %2$d ponowień, żadne nie jest zaplanowane - można użyć „Retry failed reports”."
+msgstr "Wykonano %1$d z %2$d ponowień, żadne nie jest zaplanowane – użyj przycisku „Ponów wysyłanie nieudanych raportów”."
 
 #: shop.php:371
 msgid "A keyed hash of the site address and the order ID. Stats4U can tell orders apart, but cannot read the order number."
-msgstr "Skrót (hash) z kluczem z adresu strony i ID zamówienia. Stats4U rozróżnia zamówienia, ale nie odczyta numeru zamówienia."
+msgstr "Kluczowany skrót (hash) adresu witryny i ID zamówienia. Stats4U rozróżnia zamówienia, ale nie może odczytać numeru zamówienia."
 
 #: shop.php:372
 msgid "Paid amount in minor units (cents): 4990 = 49.90."
@@ -858,7 +858,7 @@ msgstr "Pokaż przykładowy raport"
 
 #: shop.php:378
 msgid "Point at or focus a line to see what it means. The values are examples."
-msgstr "Wskazanie wiersza lub ustawienie na nim fokusu pokazuje jego znaczenie. Wartości są przykładowe."
+msgstr "Wskaż wiersz kursorem lub ustaw na nim fokus, aby zobaczyć jego znaczenie. Wartości są przykładowe."
 
 #: shop.php:390
 msgid "Never in a report:"
@@ -969,7 +969,7 @@ msgstr "Zgoda:"
 
 #: stats4u.php:2160
 msgid "the counter loads from stats4u.net and counts the visit"
-msgstr "licznik ładuje się z stats4u.net i liczy wizytę"
+msgstr "licznik wczytuje się ze stats4u.net i liczy wizytę"
 
 #: stats4u.php:2161
 msgid "Declined:"
@@ -977,11 +977,11 @@ msgstr "Odmowa:"
 
 #: stats4u.php:2161
 msgid "nothing loads, the visit is not counted"
-msgstr "nic się nie ładuje, wizyta nie jest liczona"
+msgstr "nic się nie wczytuje, wizyta nie jest liczona"
 
 #: stats4u.php:2162
 msgid "The ID for statistics is missing - the counter never loads, not even after consent"
-msgstr "Brakuje identyfikatora statystyk - licznik nigdy się nie ładuje, nawet po wyrażeniu zgody"
+msgstr "Brakuje ID dla statystyk – licznik nigdy się nie wczytuje, nawet po wyrażeniu zgody"
 
 #: shop.php:297
 msgid "report failed"
@@ -991,14 +991,14 @@ msgstr "raport nieudany"
 #: stats4u.php:1567
 #, php-format
 msgid "%s is not active as a plugin on this site. Unless it is loaded in another way, the counter loads without asking for consent."
-msgstr "%s nie jest aktywny jako wtyczka w tej witrynie. Jeśli nie jest ładowany w inny sposób, licznik ładuje się bez pytania o zgodę."
+msgstr "Wtyczka %s nie jest aktywna w tej witrynie. Jeśli nie jest wczytywana w inny sposób, licznik wczytuje się bez pytania o zgodę."
 
 #. translators: %s: name of a consent tool
 #: stats4u.php:1569
 #, php-format
 msgid "%s is not active as a plugin on this site. Unless it is loaded in another way, the counter never loads."
-msgstr "%s nie jest aktywny jako wtyczka w tej witrynie. Jeśli nie jest ładowany w inny sposób, licznik nigdy się nie załaduje."
+msgstr "Wtyczka %s nie jest aktywna w tej witrynie. Jeśli nie jest wczytywana w inny sposób, licznik nigdy się nie wczyta."
 
 #: shop.php:215
 msgid "A shop report failed and no automatic retry is scheduled. Check your settings and the server connection, then use \"Retry failed reports\"."
-msgstr "Raport sklepu nie powiódł się i nie zaplanowano automatycznego ponowienia. Należy sprawdzić ustawienia i połączenie z serwerem, a następnie użyć „Ponów wysyłanie nieudanych raportów”."
+msgstr "Wysłanie raportu sklepu nie powiodło się i nie zaplanowano automatycznego ponowienia. Sprawdź ustawienia i połączenie z serwerem, a następnie użyj przycisku „Ponów wysyłanie nieudanych raportów”."
