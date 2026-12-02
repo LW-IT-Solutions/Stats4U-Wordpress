@@ -3,7 +3,7 @@
  * Plugin Name:       Stats4U
  * Plugin URI:        https://github.com/LW-IT-Solutions/Stats4U-Wordpress
  * Description:       Puts a Stats4U visitor counter on your site. Paste the code from stats4u.net, choose where it appears and, if you use a consent banner, let it decide when the counter loads.
- * Version:           1.9.0
+ * Version:           1.9.1
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            LW IT Solutions Company
@@ -67,7 +67,7 @@ function stats4u_deaktivieren() {
 }
 
 const STATS4U_OPTION  = 'stats4u_einstellungen';
-const STATS4U_VERSION = '1.9.0';
+const STATS4U_VERSION = '1.9.1';
 /** Das offizielle Zaehlerskript - dasselbe, das der Assistent auf stats4u.net ausgibt. */
 const STATS4U_SKRIPT  = 'https://www.stats4u.net/s4u.js';
 /** Wohin das Feedback-Formular schickt - aus dem Browser, nie vom Server. */
@@ -1130,6 +1130,27 @@ function stats4u_cmp_hinweis($c) {
     );
 }
 
+/**
+ * Ist das gewaehlte Consent-Werkzeug eines mit WordPress-Plugin, das hier nicht
+ * aktiv ist? '' = nein (oder nicht feststellbar), 'nie' = der Zaehler wartet auf
+ * eine Freigabe, die so nicht kommt, 'sofort' = das Skript hat eine eigene
+ * Adresse und laedt ohne das Werkzeug gleich. Werkzeuge ohne Plugin-Liste
+ * werden auch per Skript eingebunden - fuer sie gibt es keinen Hinweis.
+ */
+function stats4u_cmp_ohne_plugin($e, $erkannte) {
+    $cmp = stats4u_cmp($e);
+    if (!$cmp || $e['consent'] === 'eigen' || empty($cmp['plugins']) || in_array($e['consent'], $erkannte, true)) {
+        return '';
+    }
+    if ($cmp['weg'] === 'extern') {
+        foreach ($cmp['attr'] as $v) {
+            if (strpos($v, '{freigabe}') !== false) { return 'nie'; }
+        }
+        return 'sofort';
+    }
+    return 'nie';
+}
+
 /** Welche Consent-Werkzeuge sind hier als Plugin aktiv? */
 function stats4u_cmps_erkannt() {
     if (!function_exists('is_plugin_active')) { require_once ABSPATH . 'wp-admin/includes/plugin.php'; }
@@ -1196,7 +1217,7 @@ function stats4u_admin_skript($seite) {
         '.s4u-buehne img{display:block;max-width:100%;height:auto}',
         '.s4u-zaehler-info{flex:1 1 260px;min-width:0}',
         '.s4u-nr{margin:0 0 2px;font-size:15px;font-weight:600;color:#1d2327}',
-        '.s4u-aktionen{margin:14px 0 4px}',
+        '.s4u-aktionen{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:14px 0 4px}',
         '.s4u-code{margin:0;padding:12px 20px 16px;border-top:1px solid #f0f0f1}',
         '.s4u-code summary{cursor:pointer;font-weight:600;padding:4px 0;color:#2271b1}',
         '.s4u-code textarea{margin-top:8px}',
@@ -1226,7 +1247,7 @@ function stats4u_admin_skript($seite) {
         '.s4u-platz:has(input:checked){border-color:var(--wp-admin-theme-color,#2271b1);box-shadow:0 0 0 1px var(--wp-admin-theme-color,#2271b1)}',
         '.s4u-platz-bild{display:block;width:100%;height:auto}',
         '.s4u-platz-zeile{display:flex;align-items:flex-start;gap:6px;font-size:13px;line-height:1.4}',
-        '.s4u-platz-zeile input{margin:1px 0 0}',
+        '.s4u-platz-zeile input{flex:none;margin:1px 0 0}',
         '.s4u-platz-bild .s4u-seite{fill:#f6f7f7;stroke:#c3c4c7}',
         '.s4u-platz-bild .s4u-grau{fill:#dcdcde}',
         '.s4u-platz-bild .s4u-fussleiste{fill:#c3c4c7}',
@@ -1285,7 +1306,7 @@ function stats4u_admin_skript($seite) {
         '.s4u-ok{color:#008a20}.s4u-fehler{color:#d63638}',
         '.s4u-fb-einleitung{margin:0;padding:14px 20px 0}',
         '.s4u-fb-haken{display:flex;gap:8px;align-items:flex-start;padding-top:4px}',
-        '.s4u-fb-haken input{margin-top:3px}',
+        '.s4u-fb-haken input{flex:none;margin-top:3px}',
         '.s4u-fb-senden{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:4px 20px 0}',
         '#s4u_fb_status{font-weight:600}',
         '#s4u_fb_status.s4u-ok{color:#008a20}',
@@ -1301,7 +1322,8 @@ function stats4u_admin_skript($seite) {
         '.s4u-buehne.s4u-dunkel .s4u-ohne-vorschau{color:#dcdcde}',
         '.s4u-ohne-vorschau::before{content:"\f128";display:block;margin:0 auto 6px;font:normal 28px/1 dashicons;color:#8c8f94}',
         '.s4u-kopieren{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 0}',
-        '.s4u-kopieren .button .dashicons{width:16px;height:16px;font-size:16px;margin:0 4px 0 -2px;vertical-align:middle;position:relative;top:-1px}',
+        '.s4u-kopieren .button{display:inline-flex;align-items:center;gap:4px}',
+        '.s4u-kopieren .button .dashicons{width:16px;height:16px;font-size:16px;line-height:1;margin:0 0 0 -2px}',
         '.s4u-kopiert{border-color:#00a32a!important;color:#00691b!important}',
         '.s4u-laedt{position:relative;padding-left:30px!important}',
         '.s4u-laedt::before{content:"";position:absolute;left:9px;top:50%;width:12px;height:12px;margin-top:-8px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:s4u-dreh .8s linear infinite}',
@@ -1358,7 +1380,8 @@ function stats4u_admin_skript($seite) {
         '.s4u-cf-schritt .dashicons{color:var(--wp-admin-theme-color,#2271b1)}',
         '.s4u-cf-ende{display:flex;flex-direction:column;gap:6px;flex:1 1 100%;min-width:0;margin-top:16px!important}',
         // Die Ergebnisse stehen unter den Schritten: Pfeil nach unten statt nach rechts.
-        '.s4u-cf>li.s4u-cf-ende::before{content:"\f347";left:14px;top:-24px;margin:0}',
+        '@media (min-width:783px){.s4u-cf>li.s4u-cf-ende::before{content:none}',
+        '.s4u-cf[data-art=sofort]>li:first-child::after,.s4u-cf:not([data-art=sofort])>li.s4u-cf-banner::after{content:"\f347";position:absolute;left:14px;top:100%;margin-top:4px;font:normal 20px/1 dashicons;color:#8c8f94}}',
         '.s4u-cf-weg{display:flex;align-items:flex-start;gap:6px;padding:6px 10px;border-radius:8px;font-size:13px;line-height:1.45}',
         '.s4u-cf-wenn{font-weight:600}',
         '.s4u-cf-ja{background:#edfaef;color:#00521a}.s4u-cf-ja .dashicons{color:#00a32a}',
@@ -1389,7 +1412,8 @@ function stats4u_admin_skript($seite) {
         // Auf dem Handy liegt das Menue oben und bricht um - keine Leiste, die seitlich schiebt.
         '.s4u-menue{position:static;flex-direction:row;flex-wrap:wrap}.s4u-menue a{padding:8px 10px}',
         '.s4u-schritte li:not(.s4u-jetzt) .s4u-schritt-name{display:none}',
-        '.s4u-buehne{min-width:0;width:100%}}',
+        '.s4u-buehne{min-width:0;width:100%}',
+        '.s4u-segment-stapel{display:flex;flex-direction:column;justify-self:stretch}.s4u-segment-stapel label+label{border-left:0;border-top:1px solid #8c8f94}}',
     )));
     // Das Skript der Seite steht lesbar in admin.js; hier kommen nur seine
     // Daten dazu, als JSON mit JSON_HEX_TAG/-AMP (siehe stats4u_aktivierer):
@@ -1534,6 +1558,19 @@ function stats4u_seite() {
         <?php return; endif; ?>
 
         <?php $cmp_fehlt = ($cmp_jetzt && $cmp_jetzt['art'] === 'pflicht' && stats4u_consent_wert($e, $cmp_jetzt) === ''); ?>
+        <?php $cmp_ohne = stats4u_cmp_ohne_plugin($e, $erkannte_cmps); ?>
+        <?php if ($cmp_ohne !== '') : ?>
+        <div class="notice notice-warning"><p><?php
+            echo esc_html(sprintf(
+                $cmp_ohne === 'sofort'
+                    /* translators: %s: name of a consent tool */
+                    ? __('%s is not active as a plugin on this site. Unless it is loaded in another way, the counter loads without asking for consent.', 'stats4u')
+                    /* translators: %s: name of a consent tool */
+                    : __('%s is not active as a plugin on this site. Unless it is loaded in another way, the counter never loads.', 'stats4u'),
+                $cmp_jetzt['name']
+            ));
+        ?></p></div>
+        <?php endif; ?>
         <?php if ($cmp_fehlt) : ?>
         <div class="notice notice-warning"><p><?php
             echo esc_html(sprintf(
@@ -1587,7 +1624,7 @@ function stats4u_seite() {
                     echo wp_kses(stats4u_menue_bild($teil), stats4u_svg_erlaubt());
                     ?><span><?php echo esc_html($name); ?></span><span class="s4u-geaendert" hidden><span class="screen-reader-text"><?php echo esc_html__('(unsaved changes)', 'stats4u'); ?></span></span><?php
                     // Ein Punkt am Menuepunkt, solange dort etwas fehlt (wie der Hinweis oben).
-                    if ($teil === 'consent' && $cmp_fehlt) : ?><span class="s4u-punkt" aria-hidden="true"></span><span class="screen-reader-text"><?php echo esc_html__('(needs attention)', 'stats4u'); ?></span><?php endif; ?></a>
+                    if ($teil === 'consent' && ($cmp_fehlt || $cmp_ohne !== '')) : ?><span class="s4u-punkt" aria-hidden="true"></span><span class="screen-reader-text"><?php echo esc_html__('(needs attention)', 'stats4u'); ?></span><?php endif; ?></a>
                 <?php endforeach; ?>
             </nav>
             <?php endif; ?>
@@ -1647,7 +1684,7 @@ function stats4u_seite() {
                             }
                             $ueberblick = array(
                                 array('location', __('Shown:', 'stats4u'), $kurz_platz[$e['platz']] ?? $kurz_platz['unter'], false),
-                                array('shield', __('Loads:', 'stats4u'), $kurz_laden, $cmp_fehlt),
+                                array('shield', __('Loads:', 'stats4u'), $kurz_laden, $cmp_fehlt || $cmp_ohne !== ''),
                                 array('chart-bar', __('Counts:', 'stats4u'), $e['metrik'] === 'uniq' ? __('unique visitors', 'stats4u') : __('every page view', 'stats4u'), false),
                             );
                             ?>
@@ -1795,7 +1832,7 @@ function stats4u_seite() {
                     </div>
                     <div class="s4u-feld">
                         <span class="s4u-lab" id="s4u_wo_lab"><?php echo esc_html__('On which pages', 'stats4u'); ?></span>
-                        <div class="s4u-segment" role="radiogroup" aria-labelledby="s4u_wo_lab"><?php
+                        <div class="s4u-segment s4u-segment-stapel" role="radiogroup" aria-labelledby="s4u_wo_lab"><?php
                             $wo = array('alle' => __('on all pages', 'stats4u'), 'start' => __('only on the front page', 'stats4u'),
                                         'einzeln' => __('only on single posts and pages', 'stats4u'));
                             foreach ($wo as $wert => $beschriftung) : ?>

@@ -1,5 +1,3 @@
-# Stats4U - pl_PL
-# Liegt beim Plugin, damit die Uebersetzung auch ohne wordpress.org mitkommt.
 msgid ""
 msgstr ""
 "Project-Id-Version: Stats4U 1.4.0\n"
@@ -30,7 +28,7 @@ msgid "Stats4U counter"
 msgstr "Licznik Stats4U"
 
 #: stats4u.php:768
-#: stats4u.php:1523
+#: stats4u.php:1547
 msgid "Your visitor counter from stats4u.net."
 msgstr "Twój licznik odwiedzin ze stats4u.net."
 
@@ -44,7 +42,7 @@ msgstr "Najpierw skonfiguruj licznik w Ustawienia > Stats4U."
 msgid "Stats4U"
 msgstr "Stats4U"
 
-#: shop.php:223
+#: shop.php:234
 #: stats4u.php:1009
 msgid "Settings"
 msgstr "Ustawienia"
@@ -65,262 +63,262 @@ msgstr "Wpisz ID, którego Twoje narzędzie do zgód używa dla statystyk – zn
 msgid "Uses the category \"%s\" of your consent tool. Change it only if yours is called differently."
 msgstr "Używa kategorii „%s” Twojego narzędzia do zgód. Zmień ją tylko wtedy, gdy u Ciebie nazywa się inaczej."
 
-#: stats4u.php:1511
+#: stats4u.php:1535
 msgid "Stats4U Visitor Counter"
 msgstr "Stats4U Licznik odwiedzin"
 
 #. translators: %s: name of a consent tool
-#: stats4u.php:1541
+#: stats4u.php:1578
 #, php-format
 msgid "%s needs the ID it uses for statistics (see \"Category or service\" below). Until you enter it, the counter does not load."
 msgstr "%s potrzebuje ID, którego używa dla statystyk (zob. „Kategoria lub usługa” poniżej). Dopóki go nie wpiszesz, licznik się nie wczyta."
 
 #. translators: 1: counter number, 2: design number
-#: stats4u.php:1554
+#: stats4u.php:1591
 #, php-format
 msgid "Received from stats4u.net: counter %1$s, design %2$s. Click \"Save Changes\" to use it."
 msgstr "Odebrano ze stats4u.net: licznik %1$s, wzór %2$s. Kliknij „Zapisz zmiany”, aby go użyć."
 
-#: stats4u.php:1562
+#: stats4u.php:1599
 msgid "Paste the code you got on stats4u.net below - or create a free counter there first. No sign-up."
 msgstr "Wklej poniżej kod otrzymany na stats4u.net – albo najpierw utwórz tam darmowy licznik. Bez rejestracji."
 
-#: stats4u.php:1583
-#: stats4u.php:1618
+#: stats4u.php:1620
+#: stats4u.php:1655
 msgid "Your counter"
 msgstr "Twój licznik"
 
-#: stats4u.php:1576
-#: stats4u.php:1889
+#: stats4u.php:1613
+#: stats4u.php:1926
 msgid "Counter"
 msgstr "Licznik"
 
 #. translators: 1: counter number, 2: design number
-#: stats4u.php:1428
-#: stats4u.php:1633
+#: stats4u.php:1452
+#: stats4u.php:1670
 #, php-format
 msgid "Counter %1$s, design %2$s"
 msgstr "Licznik %1$s, wzór %2$s"
 
 #: stats4u.php:772
-#: stats4u.php:1636
+#: stats4u.php:1673
 msgid "Preview - not counted."
 msgstr "Podgląd – nie jest liczony."
 
-#: stats4u.php:1684
+#: stats4u.php:1721
 msgid "Code from stats4u.net"
 msgstr "Kod ze stats4u.net"
 
-#: stats4u.php:1683
+#: stats4u.php:1720
 msgid "Paste your code"
 msgstr "Wklej swój kod"
 
-#: stats4u.php:1690
+#: stats4u.php:1727
 msgid "Paste the HTML, BBCode or image address from stats4u.net - or just the counter number. Design, colors, size and everything else you set there come along."
 msgstr "Wklej HTML, BBCode lub adres obrazka ze stats4u.net – albo sam numer licznika. Wzór, kolory, rozmiar i wszystko inne, co tam ustawiono, zostaną przeniesione."
 
-#: stats4u.php:1665
+#: stats4u.php:1702
 msgid "Create a free counter on stats4u.net"
 msgstr "Utwórz darmowy licznik na stats4u.net"
 
-#: stats4u.php:1670
+#: stats4u.php:1707
 msgid "At the end, a button brings the code back here."
 msgstr "Na końcu przycisk przeniesie kod z powrotem tutaj."
 
-#: stats4u.php:1576
-#: stats4u.php:1583
-#: stats4u.php:1696
+#: stats4u.php:1613
+#: stats4u.php:1620
+#: stats4u.php:1733
 msgid "Appearance"
 msgstr "Wygląd"
 
-#: stats4u.php:1699
+#: stats4u.php:1736
 msgid "Size"
 msgstr "Rozmiar"
 
-#: stats4u.php:1706
+#: stats4u.php:1743
 msgid "Sharp at any size for the modern designs. The classic pixel designs keep their original size."
 msgstr "Nowoczesne wzory są ostre w każdym rozmiarze. Klasyczne wzory pikselowe zachowują oryginalny rozmiar."
 
-#: stats4u.php:1710
+#: stats4u.php:1747
 msgid "Language of the counter"
 msgstr "Język licznika"
 
-#: stats4u.php:1713
+#: stats4u.php:1750
 msgid "as set on stats4u.net"
 msgstr "jak ustawiono na stats4u.net"
 
-#: stats4u.php:1714
+#: stats4u.php:1751
 msgid "the language of each page"
 msgstr "język danej strony"
 
-#: stats4u.php:1722
+#: stats4u.php:1759
 msgid "Dark mode"
 msgstr "Tryb ciemny"
 
-#: stats4u.php:1725
+#: stats4u.php:1762
 msgid "follow the device"
 msgstr "zgodnie z urządzeniem"
 
-#: stats4u.php:1726
+#: stats4u.php:1763
 msgid "always light"
 msgstr "zawsze jasny"
 
-#: stats4u.php:1727
+#: stats4u.php:1764
 msgid "always dark"
 msgstr "zawsze ciemny"
 
-#: stats4u.php:1734
+#: stats4u.php:1771
 msgid "Count"
 msgstr "Zliczanie"
 
-#: stats4u.php:1651
-#: stats4u.php:1736
+#: stats4u.php:1688
+#: stats4u.php:1773
 msgid "every page view"
 msgstr "każde wyświetlenie strony"
 
-#: stats4u.php:1651
-#: stats4u.php:1737
+#: stats4u.php:1688
+#: stats4u.php:1774
 msgid "unique visitors"
 msgstr "unikalni odwiedzający"
 
-#: stats4u.php:1576
-#: stats4u.php:1584
-#: stats4u.php:1750
+#: stats4u.php:1613
+#: stats4u.php:1621
+#: stats4u.php:1787
 msgid "Placement"
 msgstr "Umiejscowienie"
 
-#: stats4u.php:1753
-#: stats4u.php:1890
+#: stats4u.php:1790
+#: stats4u.php:1927
 msgid "Where to show it"
 msgstr "Gdzie pokazać"
 
-#: stats4u.php:1757
+#: stats4u.php:1794
 msgid "below your theme's footer (recommended)"
 msgstr "pod stopką motywu (zalecane)"
 
-#: stats4u.php:1758
+#: stats4u.php:1795
 msgid "inside your theme's footer, at its end"
 msgstr "w stopce motywu, na jej końcu"
 
-#: stats4u.php:1759
+#: stats4u.php:1796
 msgid "at the very end of the page"
 msgstr "na samym końcu strony"
 
-#: stats4u.php:1760
+#: stats4u.php:1797
 msgid "below the content of posts and pages"
 msgstr "pod treścią wpisów i stron"
 
-#: stats4u.php:1761
+#: stats4u.php:1798
 msgid "fixed in the bottom right corner"
 msgstr "na stałe w prawym dolnym rogu"
 
-#: stats4u.php:1762
+#: stats4u.php:1799
 msgid "fixed in the bottom left corner"
 msgstr "na stałe w lewym dolnym rogu"
 
-#: stats4u.php:1763
+#: stats4u.php:1800
 msgid "nowhere automatically - I place it myself"
 msgstr "nigdzie automatycznie – wstawię go ręcznie"
 
-#: stats4u.php:1772
+#: stats4u.php:1809
 msgid "To place it yourself, use the block \"Stats4U counter\" or the shortcode [stats4u] - for example in a footer widget."
 msgstr "Aby umieścić go samodzielnie, użyj bloku „Licznik Stats4U” albo shortcode’u [stats4u] – na przykład w widżecie w stopce."
 
-#: stats4u.php:1789
+#: stats4u.php:1826
 msgid "Alignment"
 msgstr "Wyrównanie"
 
-#: stats4u.php:1791
-#: stats4u.php:2034
+#: stats4u.php:1828
+#: stats4u.php:2071
 msgid "left"
 msgstr "do lewej"
 
-#: stats4u.php:1791
-#: stats4u.php:2034
+#: stats4u.php:1828
+#: stats4u.php:2071
 msgid "center"
 msgstr "do środka"
 
-#: stats4u.php:1791
-#: stats4u.php:2034
+#: stats4u.php:1828
+#: stats4u.php:2071
 msgid "right"
 msgstr "do prawej"
 
-#: stats4u.php:1797
+#: stats4u.php:1834
 msgid "On which pages"
 msgstr "Na których stronach"
 
-#: stats4u.php:1799
-#: stats4u.php:2035
+#: stats4u.php:1836
+#: stats4u.php:2072
 msgid "on all pages"
 msgstr "na wszystkich stronach"
 
-#: stats4u.php:1799
-#: stats4u.php:2035
+#: stats4u.php:1836
+#: stats4u.php:2072
 msgid "only on the front page"
 msgstr "tylko na stronie głównej"
 
-#: stats4u.php:1800
-#: stats4u.php:2036
+#: stats4u.php:1837
+#: stats4u.php:2073
 msgid "only on single posts and pages"
 msgstr "tylko na pojedynczych wpisach i stronach"
 
-#: stats4u.php:1577
-#: stats4u.php:1584
-#: stats4u.php:1810
+#: stats4u.php:1614
+#: stats4u.php:1621
+#: stats4u.php:1847
 msgid "Consent"
 msgstr "Zgoda"
 
-#: stats4u.php:1813
-#: stats4u.php:1891
+#: stats4u.php:1850
+#: stats4u.php:1928
 msgid "Load the counter"
 msgstr "Wczytuj licznik"
 
-#: stats4u.php:1816
+#: stats4u.php:1853
 msgid "right away - I use no consent tool"
 msgstr "od razu – nie używam narzędzia do zgód"
 
-#: stats4u.php:1818
+#: stats4u.php:1855
 msgid "Found on this site"
 msgstr "Znaleziono w tej witrynie"
 
 #. translators: %s: name of a consent tool
-#: stats4u.php:1644
-#: stats4u.php:1823
-#: stats4u.php:1834
+#: stats4u.php:1681
+#: stats4u.php:1860
+#: stats4u.php:1871
 #, php-format
 msgid "after consent in %s"
 msgstr "po zgodzie w %s"
 
-#: stats4u.php:1829
+#: stats4u.php:1866
 msgid "Consent tools"
 msgstr "Narzędzia do zgód"
 
-#: stats4u.php:1838
+#: stats4u.php:1875
 msgid "after consent in another tool - enter its attributes"
 msgstr "po zgodzie w innym narzędziu – wpisz jego atrybuty"
 
-#: stats4u.php:1842
+#: stats4u.php:1879
 msgid "With a consent tool, visitors who decline are not counted - your numbers will be lower."
 msgstr "Z narzędziem do zgód odwiedzający, którzy odmówią, nie są liczeni – Twoje liczby będą niższe."
 
-#: stats4u.php:1847
+#: stats4u.php:1884
 msgid "Category or service"
 msgstr "Kategoria lub usługa"
 
-#: stats4u.php:1855
+#: stats4u.php:1892
 msgid "Leave empty for the usual one of your tool. If your tool works with named services, enter the name you gave Stats4U there."
 msgstr "Zostaw puste, aby użyć zwykłej kategorii Twojego narzędzia. Jeśli Twoje narzędzie działa z nazwanymi usługami, wpisz nazwę nadaną tam Stats4U."
 
-#: stats4u.php:1860
+#: stats4u.php:1897
 msgid "Attributes"
 msgstr "Atrybuty"
 
-#: stats4u.php:1865
+#: stats4u.php:1902
 msgid "What your consent tool wants on a script it should only run after consent. Allowed: type, class and data-* attributes."
 msgstr "Czego Twoje narzędzie do zgód wymaga od skryptu, który ma działać dopiero po zgodzie. Dozwolone: atrybuty type, class i data-*."
 
 #. translators: %s: link to the ready-made privacy paragraph
-#: stats4u.php:1875
+#: stats4u.php:1912
 #, php-format
 msgid "A paragraph for your privacy policy is at %s."
 msgstr "Akapit do Twojej polityki prywatności znajdziesz pod %s."
@@ -330,162 +328,162 @@ msgstr "Akapit do Twojej polityki prywatności znajdziesz pod %s."
 msgid "Puts a Stats4U visitor counter on your site. Paste the code from stats4u.net, choose where it appears and, if you use a consent banner, let it decide when the counter loads."
 msgstr "Dodaje licznik odwiedzin Stats4U do Twojej witryny. Wklej kod ze stats4u.net, wybierz, gdzie ma się pojawić, a jeśli używasz banera zgód – pozwól mu decydować, kiedy licznik się wczyta."
 
-#: stats4u.php:1683
+#: stats4u.php:1720
 msgid "Your code"
 msgstr "Twój kod"
 
 #. translators: %s: a line of PHP code
-#: stats4u.php:1781
+#: stats4u.php:1818
 #, php-format
 msgid "In a theme template (PHP): %s"
 msgstr "W szablonie motywu (PHP): %s"
 
-#: stats4u.php:1585
-#: stats4u.php:1923
+#: stats4u.php:1622
+#: stats4u.php:1960
 msgid "Feedback"
 msgstr "Twoja opinia"
 
-#: stats4u.php:1925
+#: stats4u.php:1962
 msgid "Missing something, found a bug, or have an idea? Write to us - every message is read."
 msgstr "Czegoś brakuje, coś nie działa albo masz pomysł? Napisz do nas – czytamy każdą wiadomość."
 
-#: stats4u.php:1928
+#: stats4u.php:1965
 msgid "Your message"
 msgstr "Twoja wiadomość"
 
-#: stats4u.php:1935
+#: stats4u.php:1972
 msgid "Email for an answer (optional)"
 msgstr "E-mail do odpowiedzi (opcjonalnie)"
 
-#: stats4u.php:1941
+#: stats4u.php:1978
 msgid "Also send my site address and counter number"
 msgstr "Wyślij też adres mojej strony i numer licznika"
 
-#: stats4u.php:1946
+#: stats4u.php:1983
 msgid "Send feedback"
 msgstr "Wyślij opinię"
 
-#: stats4u.php:1415
+#: stats4u.php:1439
 msgid "Thank you - your message has arrived."
 msgstr "Dziękujemy – Twoja wiadomość dotarła."
 
-#: stats4u.php:1416
+#: stats4u.php:1440
 msgid "Please write a little more - at least a few words."
 msgstr "Napisz proszę trochę więcej – choć kilka słów."
 
-#: stats4u.php:1417
+#: stats4u.php:1441
 msgid "This email address does not look right."
 msgstr "Ten adres e-mail wygląda na niepoprawny."
 
-#: stats4u.php:1418
+#: stats4u.php:1442
 msgid "Too many messages from here - please try again in an hour."
 msgstr "Zbyt wiele wiadomości z tego adresu – spróbuj ponownie za godzinę."
 
-#: stats4u.php:1419
-#: stats4u.php:1459
+#: stats4u.php:1443
+#: stats4u.php:1483
 msgid "stats4u.net could not be reached. Please try again later."
 msgstr "Nie udało się połączyć ze stats4u.net. Spróbuj ponownie później."
 
 #. translators: %s: link "Privacy policy" to stats4u.net
-#: stats4u.php:1952
+#: stats4u.php:1989
 #, php-format
 msgid "Your browser sends the message to stats4u.net, together with the plugin version and the language of this page. %s"
 msgstr "Twoja przeglądarka wysyła wiadomość do stats4u.net razem z wersją wtyczki i językiem tej strony. %s"
 
-#: stats4u.php:1953
+#: stats4u.php:1990
 msgid "Privacy policy"
 msgstr "Polityka prywatności"
 
-#: stats4u.php:1514
+#: stats4u.php:1538
 msgid "Restart wizard"
 msgstr "Uruchom kreator ponownie"
 
-#: stats4u.php:1516
-#: stats4u.php:2013
+#: stats4u.php:1540
+#: stats4u.php:2050
 msgid "Custom configuration"
 msgstr "Własna konfiguracja"
 
-#: stats4u.php:1577
-#: stats4u.php:1885
+#: stats4u.php:1614
+#: stats4u.php:1922
 msgid "Done"
 msgstr "Gotowe"
 
-#: stats4u.php:1582
+#: stats4u.php:1619
 msgid "Settings sections"
 msgstr "Sekcje ustawień"
 
 #. translators: 1: counter number, 2: design number
-#: stats4u.php:1552
+#: stats4u.php:1589
 #, php-format
 msgid "Received from stats4u.net: counter %1$s, design %2$s. Continue with \"Next\"."
 msgstr "Odebrano ze stats4u.net: licznik %1$s, wzór %2$s. Przejdź dalej przyciskiem „Dalej”."
 
-#: stats4u.php:1462
-#: stats4u.php:1667
+#: stats4u.php:1486
+#: stats4u.php:1704
 msgid "Request a new counter number"
 msgstr "Poproś o nowy numer licznika"
 
-#: stats4u.php:1900
+#: stats4u.php:1937
 msgid "Back"
 msgstr "Wstecz"
 
-#: stats4u.php:1902
+#: stats4u.php:1939
 msgid "Next"
 msgstr "Dalej"
 
-#: stats4u.php:1903
+#: stats4u.php:1940
 msgid "Save and finish"
 msgstr "Zapisz i zakończ"
 
-#: stats4u.php:1894
+#: stats4u.php:1931
 msgid "Save to put the counter on your site. You can change everything later - or run this wizard again."
 msgstr "Zapisz, aby umieścić licznik na swojej stronie. Wszystko możesz później zmienić – albo uruchomić ten kreator ponownie."
 
-#: stats4u.php:2002
+#: stats4u.php:2039
 msgid "How do you want to set up your counter?"
 msgstr "Jak chcesz skonfigurować licznik?"
 
-#: stats4u.php:2005
+#: stats4u.php:2042
 msgid "Recommended"
 msgstr "Polecane"
 
-#: stats4u.php:2007
+#: stats4u.php:2044
 msgid "Wizard"
 msgstr "Kreator"
 
-#: stats4u.php:2008
+#: stats4u.php:2045
 msgid "Step by step, with a live preview - about two minutes."
 msgstr "Krok po kroku, z podglądem na żywo – około dwóch minut."
 
-#: stats4u.php:2009
+#: stats4u.php:2046
 msgid "Start the wizard"
 msgstr "Uruchom kreator"
 
-#: stats4u.php:2014
+#: stats4u.php:2051
 msgid "All settings on one page, sorted in a menu."
 msgstr "Wszystkie ustawienia na jednej stronie, uporządkowane w menu."
 
-#: stats4u.php:2015
+#: stats4u.php:2052
 msgid "Open the settings"
 msgstr "Otwórz ustawienia"
 
 #. translators: 1: number of the current step, 2: number of steps
-#: stats4u.php:1425
+#: stats4u.php:1449
 #, php-format
 msgid "Step %1$d of %2$d"
 msgstr "Krok %1$d z %2$d"
 
-#: stats4u.php:1426
+#: stats4u.php:1450
 msgid "Choose or create a counter first."
 msgstr "Najpierw wybierz lub utwórz licznik."
 
 #. translators: %s: the new counter number
-#: stats4u.php:1457
+#: stats4u.php:1481
 #, php-format
 msgid "New counter number %s - it is used as soon as you save."
 msgstr "Nowy numer licznika %s – zacznie działać po zapisaniu."
 
-#: stats4u.php:1458
+#: stats4u.php:1482
 msgid "Too many new numbers from here - please try again in an hour."
 msgstr "Zbyt wiele nowych numerów z tego adresu – spróbuj ponownie za godzinę."
 
@@ -503,36 +501,36 @@ msgstr "Sprawdź numer licznika i sekret sklepu."
 msgid "WooCommerce is required for shop reporting."
 msgstr "Raportowanie sklepu wymaga WooCommerce."
 
-#: shop.php:205
+#: shop.php:214
 msgid "A shop report failed. Stats4U retries automatically; check your settings and the server connection."
 msgstr "Wysłanie raportu sklepu nie powiodło się. Stats4U automatycznie ponawia próbę; sprawdź ustawienia i połączenie z serwerem."
 
-#: shop.php:227
+#: shop.php:238
 msgid "Enable shop reporting"
 msgstr "Włącz raportowanie sklepu"
 
-#: shop.php:228
+#: shop.php:239
 msgid "Counter number"
 msgstr "Numer licznika"
 
-#: shop.php:211
-#: shop.php:229
+#: shop.php:222
+#: shop.php:240
 msgid "Shop secret"
 msgstr "Sekret sklepu"
 
-#: shop.php:233
+#: shop.php:244
 msgid "Leave the secret blank to keep the existing one."
 msgstr "Pozostaw pole sekretu puste, aby zachować dotychczasowy sekret."
 
-#: shop.php:264
+#: shop.php:275
 msgid "Integration guide"
 msgstr "Instrukcja integracji"
 
-#: shop.php:615
+#: shop.php:630
 msgid "Stats4U: shop reporting needs attention."
 msgstr "Stats4U: raportowanie sklepu wymaga uwagi."
 
-#: shop.php:242
+#: shop.php:253
 msgid "Retry failed reports"
 msgstr "Ponów wysyłanie nieudanych raportów"
 
@@ -571,146 +569,146 @@ msgstr "Oczekuje na WooCommerce"
 msgid "Reporting off"
 msgstr "Zgłaszanie wyłączone"
 
-#: shop.php:210
+#: shop.php:221
 msgid "Reporting"
 msgstr "Zgłaszanie"
 
-#: shop.php:210
+#: shop.php:221
 msgid "On"
 msgstr "Włączone"
 
-#: shop.php:210
+#: shop.php:221
 msgid "Off"
 msgstr "Wyłączone"
 
-#: shop.php:211
-#: shop.php:231
-#: stats4u.php:1907
+#: shop.php:222
+#: shop.php:242
+#: stats4u.php:1944
 msgid "Saved"
 msgstr "Zapisano"
 
-#: shop.php:211
+#: shop.php:222
 msgid "Missing"
 msgstr "Brak"
 
-#: shop.php:212
-#: shop.php:239
+#: shop.php:223
+#: shop.php:250
 msgid "Failed reports"
 msgstr "Nieudane zgłoszenia"
 
-#: shop.php:213
-#: shop.php:246
+#: shop.php:224
+#: shop.php:257
 msgid "Not sent"
 msgstr "Niewysłane"
 
-#: shop.php:224
+#: shop.php:235
 msgid "Enable shop reporting in your Stats4U owner link, create a shop secret and enter it here. When reporting is on, your server sends confirmed payments and refunds to stats4u.net under your counter number: paid and refunded amount, currency, payment time and a keyed (pseudonymous) order reference. No customer details and no product details are sent."
 msgstr "Należy włączyć raportowanie sklepu w linku właściciela Stats4U, utworzyć sekret sklepu i wpisać go tutaj. Gdy raportowanie jest włączone, serwer wysyła do stats4u.net pod numerem licznika potwierdzone płatności i zwroty: zapłaconą i zwróconą kwotę, walutę, czas płatności i kluczowany (pseudonimowy) identyfikator zamówienia. Dane klientów i produktów nie są wysyłane."
 
-#: shop.php:227
+#: shop.php:238
 msgid "Shop reporting"
 msgstr "Zgłaszanie ze sklepu"
 
 #. translators: %s: list of currency codes
-#: shop.php:250
+#: shop.php:261
 #, php-format
 msgid "These orders were not sent and are not retried: their currency is not supported or their amount could not be read. Stats4U accepts %s."
 msgstr "Te zamówienia nie zostały wysłane i nie będą ponawiane: ich waluta nie jest obsługiwana lub nie udało się odczytać kwoty. Stats4U przyjmuje %s."
 
-#: shop.php:256
+#: shop.php:267
 msgid "Clear the list of orders that were not sent? The orders themselves stay in WooCommerce; they are not sent to Stats4U."
 msgstr "Wyczyścić listę niewysłanych zamówień? Same zamówienia pozostają w WooCommerce; nie są wysyłane do Stats4U."
 
-#: shop.php:256
-#: shop.php:259
+#: shop.php:267
+#: shop.php:270
 msgid "Clear this list"
 msgstr "Wyczyść tę listę"
 
-#: shop.php:276
+#: shop.php:287
 msgid "report failed, retried automatically"
 msgstr "zgłoszenie nieudane, ponawiane automatycznie"
 
-#: shop.php:277
+#: shop.php:288
 msgid "currency not supported"
 msgstr "waluta nieobsługiwana"
 
-#: shop.php:278
+#: shop.php:289
 msgid "amount could not be read"
 msgstr "nie udało się odczytać kwoty"
 
-#: shop.php:280
+#: shop.php:291
 msgid "Order"
 msgstr "Zamówienie"
 
-#: shop.php:280
+#: shop.php:291
 msgid "Reason"
 msgstr "Powód"
 
-#: shop.php:388
+#: shop.php:403
 msgid "Paid amount"
 msgstr "Zapłacona kwota"
 
-#: shop.php:389
+#: shop.php:404
 msgid "Refunded amount"
 msgstr "Zwrócona kwota"
 
-#: shop.php:390
+#: shop.php:405
 msgid "Currency"
 msgstr "Waluta"
 
-#: shop.php:391
+#: shop.php:406
 msgid "Payment time"
 msgstr "Czas płatności"
 
-#: shop.php:392
+#: shop.php:407
 msgid "Keyed order reference (pseudonymous)"
 msgstr "Kluczowany identyfikator zamówienia (pseudonimowy)"
 
-#: shop.php:394
+#: shop.php:409
 msgid "What a report contains"
 msgstr "Co zawiera zgłoszenie"
 
-#: shop.php:396
+#: shop.php:411
 msgid "Confirmed payment or refund"
 msgstr "Potwierdzona płatność lub zwrot"
 
-#: shop.php:396
+#: shop.php:411
 msgid "in WooCommerce, only with reporting switched on"
 msgstr "w WooCommerce, tylko przy włączonym zgłaszaniu"
 
-#: shop.php:397
+#: shop.php:412
 msgid "Your server signs the report"
 msgstr "Serwer witryny podpisuje zgłoszenie"
 
-#: shop.php:397
+#: shop.php:412
 msgid "with the shop secret"
 msgstr "sekretem sklepu"
 
-#: shop.php:403
+#: shop.php:418
 msgid "under your counter number"
 msgstr "pod numerem licznika"
 
-#: shop.php:405
+#: shop.php:420
 msgid "Never sent: customer details and product details."
 msgstr "Nigdy nie są wysyłane: dane klientów i dane produktów."
 
-#: shop.php:422
-#: stats4u.php:1447
+#: shop.php:437
+#: stats4u.php:1471
 msgid "Cancel"
 msgstr "Anuluj"
 
-#: shop.php:616
+#: shop.php:631
 msgid "Hide this notice"
 msgstr "Ukryj to powiadomienie"
 
 #: stats4u.php:771
-#: stats4u.php:1622
-#: stats4u.php:1887
+#: stats4u.php:1659
+#: stats4u.php:1924
 msgid "Preview of the Stats4U counter"
 msgstr "Podgląd licznika Stats4U"
 
 #: stats4u.php:773
-#: stats4u.php:1429
+#: stats4u.php:1453
 msgid "The preview image could not be loaded from stats4u.net. The counter on your site is not affected."
 msgstr "Nie udało się załadować obrazu podglądu ze stats4u.net. Nie ma to wpływu na licznik w witrynie."
 
@@ -718,269 +716,289 @@ msgstr "Nie udało się załadować obrazu podglądu ze stats4u.net. Nie ma to w
 msgid "Set up the counter"
 msgstr "Skonfiguruj licznik"
 
-#: stats4u.php:1430
+#: stats4u.php:1454
 msgid "Copied"
 msgstr "Skopiowano"
 
-#: stats4u.php:1431
+#: stats4u.php:1455
 msgid "Copying failed. The text is selected; press Ctrl+C to copy it."
 msgstr "Kopiowanie nie powiodło się. Tekst jest zaznaczony; Ctrl+C go skopiuje."
 
 #. translators: 1: number of characters typed, 2: maximum number of characters
-#: stats4u.php:1433
+#: stats4u.php:1457
 #, php-format
 msgid "%1$s of %2$s characters"
 msgstr "%1$s z %2$s znaków"
 
 #. translators: %s: the current counter number
-#: stats4u.php:1461
+#: stats4u.php:1485
 #, php-format
 msgid "Request a new counter number? It replaces counter %s in the code below and is used as soon as you save."
 msgstr "Poprosić o nowy numer licznika? Zastąpi on licznik %s w kodzie poniżej i obowiązuje od zapisania."
 
-#: stats4u.php:1590
+#: stats4u.php:1627
 msgid "(needs attention)"
 msgstr "(wymaga uwagi)"
 
-#: stats4u.php:2029
+#: stats4u.php:2066
 msgid "below the footer"
 msgstr "pod stopką"
 
-#: stats4u.php:2029
+#: stats4u.php:2066
 msgid "in the footer"
 msgstr "w stopce"
 
-#: stats4u.php:2030
+#: stats4u.php:2067
 msgid "end of the page"
 msgstr "koniec strony"
 
-#: stats4u.php:2030
+#: stats4u.php:2067
 msgid "below the content"
 msgstr "pod treścią"
 
-#: stats4u.php:2031
+#: stats4u.php:2068
 msgid "bottom right corner"
 msgstr "prawy dolny róg"
 
-#: stats4u.php:2031
+#: stats4u.php:2068
 msgid "bottom left corner"
 msgstr "lewy dolny róg"
 
-#: stats4u.php:2032
+#: stats4u.php:2069
 msgid "block or shortcode only"
 msgstr "tylko blok lub shortcode"
 
-#: stats4u.php:1641
+#: stats4u.php:1678
 msgid "after consent in another tool"
 msgstr "po zgodzie w innym narzędziu"
 
-#: stats4u.php:1646
+#: stats4u.php:1683
 msgid "right away"
 msgstr "od razu"
 
-#: stats4u.php:1649
+#: stats4u.php:1686
 msgid "Shown:"
 msgstr "Wyświetlany:"
 
-#: stats4u.php:1650
+#: stats4u.php:1687
 msgid "Loads:"
 msgstr "Ładuje się:"
 
-#: stats4u.php:1651
+#: stats4u.php:1688
 msgid "Counts:"
 msgstr "Liczy:"
 
-#: stats4u.php:1654
+#: stats4u.php:1691
 msgid "Current settings"
 msgstr "Bieżące ustawienia"
 
-#: stats4u.php:2136
+#: stats4u.php:2173
 msgid "Copy"
 msgstr "Kopiuj"
 
-#: shop.php:280
+#: shop.php:291
 msgid "Automatic retries"
 msgstr "Automatyczne ponowienia"
 
 #. translators: 1: number of the retry, 2: waiting time before it, e.g. "16 mins"
-#: shop.php:324
+#: shop.php:339
 #, php-format
 msgid "Retry %1$d: about %2$s after the previous attempt"
 msgstr "Ponowienie %1$d: około %2$s po poprzedniej próbie"
 
 #. translators: %s: time span, e.g. "14 mins"
-#: shop.php:332
+#: shop.php:347
 #, php-format
 msgid "next in %s"
 msgstr "następne za %s"
 
-#: shop.php:333
+#: shop.php:348
 msgid "next with the next WP-Cron run"
 msgstr "następne przy kolejnym uruchomieniu WP-Cron"
 
 #. translators: 1: number of retries made, 2: maximum number of retries, 3: when the next one runs
-#: shop.php:335
+#: shop.php:350
 #, php-format
 msgid "%1$d of %2$d retries made, %3$s"
 msgstr "Wykonano %1$d z %2$d ponowień, %3$s"
 
-#: shop.php:337
+#: shop.php:352
 msgid "No more automatic retries - use \"Retry failed reports\"."
 msgstr "Brak kolejnych automatycznych ponowień - można użyć „Retry failed reports”."
 
 #. translators: 1: number of retries made, 2: maximum number of retries
-#: shop.php:340
+#: shop.php:355
 #, php-format
 msgid "%1$d of %2$d retries made, none scheduled - use \"Retry failed reports\"."
 msgstr "Wykonano %1$d z %2$d ponowień, żadne nie jest zaplanowane - można użyć „Retry failed reports”."
 
-#: shop.php:356
+#: shop.php:371
 msgid "A keyed hash of the site address and the order ID. Stats4U can tell orders apart, but cannot read the order number."
 msgstr "Skrót (hash) z kluczem z adresu strony i ID zamówienia. Stats4U rozróżnia zamówienia, ale nie odczyta numeru zamówienia."
 
-#: shop.php:357
+#: shop.php:372
 msgid "Paid amount in minor units (cents): 4990 = 49.90."
 msgstr "Zapłacona kwota w najmniejszych jednostkach (groszach): 4990 = 49,90."
 
-#: shop.php:358
+#: shop.php:373
 msgid "Refunded amount in minor units. A refund sends the order again with this value."
 msgstr "Zwrócona kwota w najmniejszych jednostkach. Zwrot wysyła zamówienie ponownie z tą wartością."
 
-#: shop.php:359
+#: shop.php:374
 msgid "The currency of the order."
 msgstr "Waluta zamówienia."
 
-#: shop.php:360
+#: shop.php:375
 msgid "When the order was paid, as a Unix timestamp."
 msgstr "Moment zapłaty jako znacznik czasu Unix."
 
-#: shop.php:362
+#: shop.php:377
 msgid "Show an example report"
 msgstr "Pokaż przykładowy raport"
 
-#: shop.php:363
+#: shop.php:378
 msgid "Point at or focus a line to see what it means. The values are examples."
 msgstr "Wskazanie wiersza lub ustawienie na nim fokusu pokazuje jego znaczenie. Wartości są przykładowe."
 
-#: shop.php:375
+#: shop.php:390
 msgid "Never in a report:"
 msgstr "Nigdy w raporcie:"
 
-#: shop.php:376
+#: shop.php:391
 msgid "customer name"
 msgstr "imię i nazwisko klienta"
 
-#: shop.php:376
+#: shop.php:391
 msgid "email address"
 msgstr "adres e-mail"
 
-#: shop.php:376
+#: shop.php:391
 msgid "addresses"
 msgstr "adresy"
 
-#: shop.php:376
+#: shop.php:391
 msgid "products"
 msgstr "produkty"
 
-#: shop.php:376
+#: shop.php:391
 msgid "order number"
 msgstr "numer zamówienia"
 
 #. translators: 1: where the counter is shown, 2: alignment, 3: on which pages
-#: stats4u.php:1437
-#: stats4u.php:2092
+#: stats4u.php:1461
+#: stats4u.php:2129
 #, php-format
 msgid "Preview: %1$s, %2$s, %3$s."
 msgstr "Podgląd: %1$s, %2$s, %3$s."
 
-#: stats4u.php:1438
-#: stats4u.php:2086
+#: stats4u.php:1462
+#: stats4u.php:2123
 msgid "shown:"
 msgstr "wyświetlany:"
 
-#: stats4u.php:1439
-#: stats4u.php:2086
+#: stats4u.php:1463
+#: stats4u.php:2123
 msgid "not shown:"
 msgstr "niewyświetlany:"
 
-#: stats4u.php:1440
-#: stats4u.php:2109
+#: stats4u.php:1464
+#: stats4u.php:2146
 msgid "your consent tool"
 msgstr "narzędzie do zgód"
 
 #. translators: %s: list of settings sections, e.g. "Appearance, Placement"
-#: stats4u.php:1442
+#: stats4u.php:1466
 #, php-format
 msgid "Unsaved changes in: %s"
 msgstr "Niezapisane zmiany w: %s"
 
-#: stats4u.php:1443
+#: stats4u.php:1467
 msgid "Discard all changes since the page was loaded? The saved settings stay as they are."
 msgstr "Odrzucić wszystkie zmiany od wczytania strony? Zapisane ustawienia pozostaną bez zmian."
 
-#: stats4u.php:1444
-#: stats4u.php:1909
+#: stats4u.php:1468
+#: stats4u.php:1946
 msgid "Discard changes"
 msgstr "Odrzuć zmiany"
 
-#: stats4u.php:1445
+#: stats4u.php:1469
 msgid "Changes discarded."
 msgstr "Zmiany odrzucone."
 
-#: stats4u.php:1588
+#: stats4u.php:1625
 msgid "(unsaved changes)"
 msgstr "(niezapisane zmiany)"
 
-#: stats4u.php:2070
+#: stats4u.php:2107
 msgid "Front page"
 msgstr "Strona główna"
 
-#: stats4u.php:2070
+#: stats4u.php:2107
 msgid "Posts and pages"
 msgstr "Wpisy i strony"
 
-#: stats4u.php:2070
+#: stats4u.php:2107
 msgid "Archives and blog"
 msgstr "Archiwa i blog"
 
-#: stats4u.php:2073
+#: stats4u.php:2110
 msgid "Preview"
 msgstr "Podgląd"
 
-#: stats4u.php:2084
+#: stats4u.php:2121
 msgid "Where the counter appears automatically"
 msgstr "Gdzie licznik pojawia się automatycznie"
 
-#: stats4u.php:2112
+#: stats4u.php:2149
 msgid "What happens on a visit"
 msgstr "Co dzieje się podczas wizyty"
 
-#: stats4u.php:2114
+#: stats4u.php:2151
 msgid "A visitor opens a page"
 msgstr "Odwiedzający otwiera stronę"
 
 #. translators: %s: name of a consent tool
-#: stats4u.php:2118
+#: stats4u.php:2155
 #, php-format
 msgid "%s asks for consent"
 msgstr "%s pyta o zgodę"
 
-#: stats4u.php:2123
+#: stats4u.php:2160
 msgid "Accepted:"
 msgstr "Zgoda:"
 
-#: stats4u.php:2123
+#: stats4u.php:2160
 msgid "the counter loads from stats4u.net and counts the visit"
 msgstr "licznik ładuje się z stats4u.net i liczy wizytę"
 
-#: stats4u.php:2124
+#: stats4u.php:2161
 msgid "Declined:"
 msgstr "Odmowa:"
 
-#: stats4u.php:2124
+#: stats4u.php:2161
 msgid "nothing loads, the visit is not counted"
 msgstr "nic się nie ładuje, wizyta nie jest liczona"
 
-#: stats4u.php:2125
+#: stats4u.php:2162
 msgid "The ID for statistics is missing - the counter never loads, not even after consent"
 msgstr "Brakuje identyfikatora statystyk - licznik nigdy się nie ładuje, nawet po wyrażeniu zgody"
+
+#: shop.php:297
+msgid "report failed"
+msgstr "raport nieudany"
+
+#. translators: %s: name of a consent tool
+#: stats4u.php:1567
+#, php-format
+msgid "%s is not active as a plugin on this site. Unless it is loaded in another way, the counter loads without asking for consent."
+msgstr "%s nie jest aktywny jako wtyczka w tej witrynie. Jeśli nie jest ładowany w inny sposób, licznik ładuje się bez pytania o zgodę."
+
+#. translators: %s: name of a consent tool
+#: stats4u.php:1569
+#, php-format
+msgid "%s is not active as a plugin on this site. Unless it is loaded in another way, the counter never loads."
+msgstr "%s nie jest aktywny jako wtyczka w tej witrynie. Jeśli nie jest ładowany w inny sposób, licznik nigdy się nie załaduje."
+
+#: shop.php:215
+msgid "A shop report failed and no automatic retry is scheduled. Check your settings and the server connection, then use \"Retry failed reports\"."
+msgstr "Raport sklepu nie powiódł się i nie zaplanowano automatycznego ponowienia. Należy sprawdzić ustawienia i połączenie z serwerem, a następnie użyć „Ponów wysyłanie nieudanych raportów”."

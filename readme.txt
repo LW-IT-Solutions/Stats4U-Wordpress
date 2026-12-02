@@ -4,7 +4,7 @@ Tags: counter, visitor counter, hit counter, statistics, consent
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.9.0
+Stable tag: 1.9.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -303,6 +303,14 @@ plugin and removed it again.
 
 == Changelog ==
 
+= 1.9.1 =
+* Placement and feedback: the radio buttons and the checkbox keep their round or square shape on phones.
+* Your counter: "Create a free counter on stats4u.net" and "Request a new counter number" have space between them when they wrap.
+* Placement: "On which pages" is a clean column on phones instead of a ragged second row.
+* Consent: in "What happens on a visit" the arrow to the result starts below the consent tool.
+* Consent: a notice when the chosen consent tool has a WordPress plugin that is not active on this site.
+* Shop: "retried automatically" (in the list and in the notice above it) is only shown while a retry is scheduled; the icons in "Retry failed reports" and "Clear this list" sit on the text line; on phones the retry count stays together with its text.
+
 = 1.9.0 =
 * Placement: a live preview of the page in which the counter glides to the
   chosen place and alignment, with the kinds of pages it appears on.
@@ -436,6 +444,9 @@ plugin and removed it again.
 * First release: shortcode, footer, dark mode, settings page.
 
 == Upgrade Notice ==
+
+= 1.9.1 =
+Display fixes on the settings and shop pages and a notice when the chosen consent tool is not active. No change to what is sent. Your settings are kept.
 
 = 1.9.0 =
 Live previews for placement and consent, unsaved-changes markers, retry timeline and an example report on the shop page. No change to what is sent. Your settings are kept.

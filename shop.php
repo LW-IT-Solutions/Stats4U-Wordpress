@@ -202,7 +202,18 @@ function stats4u_shop_page() {
 		echo '<div class="notice notice-warning"><p>' . esc_html__( 'WooCommerce is required for shop reporting.', 'stats4u' ) . '</p></div>';
 	}
 	if ( $fehler ) {
-		echo '<div class="notice notice-error"><p>' . esc_html__( 'A shop report failed. Stats4U retries automatically; check your settings and the server connection.', 'stats4u' ) . '</p></div>';
+		// "retries automatically" only while a retry of one of them is really scheduled.
+		$geplant = false;
+		foreach ( array_keys( $fehler ) as $oid ) {
+			if ( wp_next_scheduled( 'stats4u_shop_retry', array( absint( $oid ) ) ) ) {
+				$geplant = true;
+				break;
+			}
+		}
+		$text = $geplant
+			? __( 'A shop report failed. Stats4U retries automatically; check your settings and the server connection.', 'stats4u' )
+			: __( 'A shop report failed and no automatic retry is scheduled. Check your settings and the server connection, then use "Retry failed reports".', 'stats4u' );
+		echo '<div class="notice notice-error"><p>' . esc_html( $text ) . '</p></div>';
 	}
 
 	// Kennzahlen: nur aus den gespeicherten Optionen, keine Anfrage.
@@ -281,6 +292,10 @@ function stats4u_shop_tabelle( $liste, $versuche = false ) {
 	foreach ( $liste as $oid => $grund ) {
 		$oid   = absint( $oid );
 		$g     = isset( $gruende[ $grund ] ) ? $gruende[ $grund ] : $gruende['amount'];
+		// "retried automatically" only while a retry is really scheduled.
+		if ( 'failed' === $grund && ! wp_next_scheduled( 'stats4u_shop_retry', array( $oid ) ) ) {
+			$g = array( 'fehler', __( 'report failed', 'stats4u' ) );
+		}
 		$order = ( $oid && function_exists( 'wc_get_order' ) ) ? wc_get_order( $oid ) : false;
 		$nr    = '#' . ( $order ? $order->get_order_number() : $oid );
 		echo '<tr><td>' . ( $order ? '<a href="' . esc_url( $order->get_edit_order_url() ) . '">' . esc_html( $nr ) . '</a>' : esc_html( $nr ) ) . '</td>';

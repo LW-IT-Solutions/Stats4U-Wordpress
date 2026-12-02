@@ -134,14 +134,18 @@
 	width: 150px;
 }
 
+.s4u-shop .button:has(> .dashicons) {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
 .s4u-shop .button .dashicons {
 	width: 16px;
 	height: 16px;
 	font-size: 16px;
-	margin: 0 4px 0 -2px;
-	vertical-align: middle;
-	position: relative;
-	top: -1px;
+	line-height: 1;
+	margin: 0 0 0 -2px;
 }
 
 /* Schalter */
@@ -211,6 +215,13 @@
 
 .s4u-shop-tabelle .s4u-pille {
 	border-radius: 8px;
+}
+
+/* 1.9.1: a short reason stays on one line next to the order number. */
+@media (min-width: 783px) {
+	.s4u-shop-tabelle .s4u-pille {
+		white-space: nowrap;
+	}
 }
 
 /* Was gesendet wird */
@@ -535,6 +546,11 @@
 
 	.s4u-shop .button {
 		min-height: 40px;
+	}
+
+	.s4u-versuche-text {
+		display: block;
+		margin-top: 4px;
 	}
 }
 
