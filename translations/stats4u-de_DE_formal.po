@@ -65,13 +65,13 @@ msgstr "Verwendet die Kategorie „%s“ Ihres Consent-Tools. Ändern Sie sie nu
 
 #: stats4u.php:1535
 msgid "Stats4U Visitor Counter"
-msgstr "Stats4U Besucherzähler"
+msgstr "Stats4U-Besucherzähler"
 
 #. translators: %s: name of a consent tool
 #: stats4u.php:1578
 #, php-format
 msgid "%s needs the ID it uses for statistics (see \"Category or service\" below). Until you enter it, the counter does not load."
-msgstr "%s braucht die ID, die es für Statistik verwendet (siehe „Kategorie oder Dienst“ unten). Solange sie fehlt, lädt der Zähler nicht."
+msgstr "%s braucht die ID, die dieses Tool für Statistik verwendet (siehe „Kategorie oder Dienst“ unten). Solange sie fehlt, lädt der Zähler nicht."
 
 #. translators: 1: counter number, 2: design number
 #: stats4u.php:1591
@@ -222,7 +222,7 @@ msgstr "nirgends automatisch – ich platziere ihn selbst"
 
 #: stats4u.php:1809
 msgid "To place it yourself, use the block \"Stats4U counter\" or the shortcode [stats4u] - for example in a footer widget."
-msgstr "Zum Selbst-Platzieren nutzen Sie den Block „Stats4U-Zähler“ oder den Shortcode [stats4u] – zum Beispiel in einem Widget im Fußbereich."
+msgstr "Um ihn selbst zu platzieren, nutzen Sie den Block „Stats4U-Zähler“ oder den Shortcode [stats4u] – zum Beispiel in einem Widget im Fußbereich."
 
 #: stats4u.php:1826
 msgid "Alignment"
@@ -433,7 +433,7 @@ msgstr "Weiter"
 
 #: stats4u.php:1940
 msgid "Save and finish"
-msgstr "Speichern und fertig"
+msgstr "Speichern und abschließen"
 
 #: stats4u.php:1931
 msgid "Save to put the counter on your site. You can change everything later - or run this wizard again."
@@ -499,15 +499,15 @@ msgstr "Prüfen Sie die Zählernummer und das Shop-Geheimnis."
 
 #: shop.php:202
 msgid "WooCommerce is required for shop reporting."
-msgstr "Für Shop-Berichte wird WooCommerce benötigt."
+msgstr "Für Shop-Meldungen wird WooCommerce benötigt."
 
 #: shop.php:214
 msgid "A shop report failed. Stats4U retries automatically; check your settings and the server connection."
-msgstr "Ein Shop-Bericht ist fehlgeschlagen. Stats4U versucht es automatisch erneut; prüfen Sie Ihre Einstellungen und die Serververbindung."
+msgstr "Eine Shop-Meldung ist fehlgeschlagen. Stats4U versucht es automatisch erneut; prüfen Sie Ihre Einstellungen und die Serververbindung."
 
 #: shop.php:238
 msgid "Enable shop reporting"
-msgstr "Shop-Berichte aktivieren"
+msgstr "Shop-Meldungen aktivieren"
 
 #: shop.php:239
 msgid "Counter number"
@@ -528,11 +528,11 @@ msgstr "Integrationsanleitung"
 
 #: shop.php:630
 msgid "Stats4U: shop reporting needs attention."
-msgstr "Stats4U: Die Shop-Berichte erfordern Ihre Aufmerksamkeit."
+msgstr "Stats4U: Die Shop-Meldungen erfordern Ihre Aufmerksamkeit."
 
 #: shop.php:253
 msgid "Retry failed reports"
-msgstr "Fehlgeschlagene Berichte erneut senden"
+msgstr "Fehlgeschlagene Meldungen erneut senden"
 
 #. Plugin URI of the plugin
 #: stats4u.php
@@ -603,7 +603,7 @@ msgstr "Nicht gesendet"
 
 #: shop.php:235
 msgid "Enable shop reporting in your Stats4U owner link, create a shop secret and enter it here. When reporting is on, your server sends confirmed payments and refunds to stats4u.net under your counter number: paid and refunded amount, currency, payment time and a keyed (pseudonymous) order reference. No customer details and no product details are sent."
-msgstr "Die Shop-Meldung im Stats4U-Inhaberlink einschalten, ein Shop-Geheimnis anlegen und hier eintragen. Ist die Meldung an, sendet der Server bestätigte Zahlungen und Erstattungen unter der Zählernummer an stats4u.net: bezahlten und erstatteten Betrag, Währung, Zahlungszeit und einen mit Schlüssel gebildeten (pseudonymen) Bestellbezug. Es werden keine Kunden- und keine Produktangaben gesendet."
+msgstr "Die Shop-Meldungen im Stats4U-Inhaberlink einschalten, ein Shop-Geheimnis anlegen und hier eintragen. Sind die Meldungen an, sendet der Server bestätigte Zahlungen und Erstattungen unter der Zählernummer an stats4u.net: bezahlten und erstatteten Betrag, Währung, Zahlungszeitpunkt und eine mit Schlüssel gebildete (pseudonyme) Bestellreferenz. Es werden keine Kunden- und keine Produktdaten gesendet."
 
 #: shop.php:238
 msgid "Shop reporting"
@@ -613,7 +613,7 @@ msgstr "Shop-Meldungen"
 #: shop.php:261
 #, php-format
 msgid "These orders were not sent and are not retried: their currency is not supported or their amount could not be read. Stats4U accepts %s."
-msgstr "Diese Bestellungen wurden nicht gesendet und werden nicht erneut versucht: Ihre Währung wird nicht unterstützt oder ihr Betrag ließ sich nicht lesen. Stats4U nimmt %s an."
+msgstr "Diese Bestellungen wurden nicht gesendet und werden nicht erneut versucht: ihre Währung wird nicht unterstützt oder ihr Betrag ließ sich nicht lesen. Stats4U nimmt %s an."
 
 #: shop.php:267
 msgid "Clear the list of orders that were not sent? The orders themselves stay in WooCommerce; they are not sent to Stats4U."
@@ -662,7 +662,7 @@ msgstr "Zahlungszeitpunkt"
 
 #: shop.php:407
 msgid "Keyed order reference (pseudonymous)"
-msgstr "Verschlüsselte Bestellreferenz (pseudonym)"
+msgstr "Mit Schlüssel gebildete Bestellreferenz (pseudonym)"
 
 #: shop.php:409
 msgid "What a report contains"
@@ -678,7 +678,7 @@ msgstr "in WooCommerce, nur bei eingeschalteten Meldungen"
 
 #: shop.php:412
 msgid "Your server signs the report"
-msgstr "Der eigene Server signiert die Meldung"
+msgstr "Ihr Server signiert die Meldung"
 
 #: shop.php:412
 msgid "with the shop secret"
@@ -686,7 +686,7 @@ msgstr "mit dem Shop-Geheimnis"
 
 #: shop.php:418
 msgid "under your counter number"
-msgstr "unter der eigenen Zählernummer"
+msgstr "unter Ihrer Zählernummer"
 
 #: shop.php:420
 msgid "Never sent: customer details and product details."
@@ -770,7 +770,7 @@ msgstr "nur Block oder Shortcode"
 
 #: stats4u.php:1678
 msgid "after consent in another tool"
-msgstr "nach Einwilligung in einem anderen Werkzeug"
+msgstr "nach Einwilligung in einem anderen Tool"
 
 #: stats4u.php:1683
 msgid "right away"
@@ -810,11 +810,11 @@ msgstr "Wiederholung %1$d: etwa %2$s nach dem vorigen Versuch"
 #: shop.php:347
 #, php-format
 msgid "next in %s"
-msgstr "nächster in %s"
+msgstr "nächste in %s"
 
 #: shop.php:348
 msgid "next with the next WP-Cron run"
-msgstr "nächster beim nächsten WP-Cron-Lauf"
+msgstr "nächste beim nächsten WP-Cron-Lauf"
 
 #. translators: 1: number of retries made, 2: maximum number of retries, 3: when the next one runs
 #: shop.php:350
@@ -824,17 +824,17 @@ msgstr "%1$d von %2$d Wiederholungen erfolgt, %3$s"
 
 #: shop.php:352
 msgid "No more automatic retries - use \"Retry failed reports\"."
-msgstr "Keine automatischen Wiederholungen mehr - über „Retry failed reports“ erneut senden."
+msgstr "Keine automatischen Wiederholungen mehr – „Fehlgeschlagene Meldungen erneut senden“ verwenden."
 
 #. translators: 1: number of retries made, 2: maximum number of retries
 #: shop.php:355
 #, php-format
 msgid "%1$d of %2$d retries made, none scheduled - use \"Retry failed reports\"."
-msgstr "%1$d von %2$d Wiederholungen erfolgt, keine geplant - über „Retry failed reports“ erneut senden."
+msgstr "%1$d von %2$d Wiederholungen erfolgt, keine geplant – „Fehlgeschlagene Meldungen erneut senden“ verwenden."
 
 #: shop.php:371
 msgid "A keyed hash of the site address and the order ID. Stats4U can tell orders apart, but cannot read the order number."
-msgstr "Ein mit Schlüssel gebildeter Hash aus Seitenadresse und Bestell-ID. Stats4U kann Bestellungen unterscheiden, die Bestellnummer aber nicht lesen."
+msgstr "Ein mit Schlüssel gebildeter Hash aus Website-Adresse und Bestell-ID. Stats4U kann Bestellungen unterscheiden, die Bestellnummer aber nicht lesen."
 
 #: shop.php:372
 msgid "Paid amount in minor units (cents): 4990 = 49.90."
@@ -854,15 +854,15 @@ msgstr "Zeitpunkt der Zahlung als Unix-Zeitstempel."
 
 #: shop.php:377
 msgid "Show an example report"
-msgstr "Beispielbericht zeigen"
+msgstr "Beispielmeldung zeigen"
 
 #: shop.php:378
 msgid "Point at or focus a line to see what it means. The values are examples."
-msgstr "Beim Zeigen auf eine Zeile oder mit dem Fokus darauf erscheint ihre Bedeutung. Die Werte sind Beispiele."
+msgstr "Zeigen Sie auf eine Zeile oder setzen Sie den Fokus darauf, um ihre Bedeutung zu sehen. Die Werte sind Beispiele."
 
 #: shop.php:390
 msgid "Never in a report:"
-msgstr "Nie in einem Bericht:"
+msgstr "Nie in einer Meldung:"
 
 #: shop.php:391
 msgid "customer name"
@@ -904,7 +904,7 @@ msgstr "nicht angezeigt:"
 #: stats4u.php:1464
 #: stats4u.php:2146
 msgid "your consent tool"
-msgstr "das Consent-Werkzeug"
+msgstr "Ihr Consent-Tool"
 
 #. translators: %s: list of settings sections, e.g. "Appearance, Placement"
 #: stats4u.php:1466
@@ -981,7 +981,7 @@ msgstr "nichts lädt, der Besuch wird nicht gezählt"
 
 #: stats4u.php:2162
 msgid "The ID for statistics is missing - the counter never loads, not even after consent"
-msgstr "Die Kennung für Statistik fehlt - der Zähler lädt nie, auch nicht nach der Einwilligung"
+msgstr "Die ID für Statistik fehlt – der Zähler lädt nie, auch nicht nach der Einwilligung"
 
 #: shop.php:297
 msgid "report failed"
@@ -1001,4 +1001,4 @@ msgstr "%s ist auf dieser Website nicht als Plugin aktiv. Wird es nicht auf ande
 
 #: shop.php:215
 msgid "A shop report failed and no automatic retry is scheduled. Check your settings and the server connection, then use \"Retry failed reports\"."
-msgstr "Ein Shop-Bericht ist fehlgeschlagen, und keine automatische Wiederholung ist geplant. Einstellungen und Serververbindung prüfen, dann „Fehlgeschlagene Berichte erneut senden“ verwenden."
+msgstr "Eine Shop-Meldung ist fehlgeschlagen, und keine automatische Wiederholung ist geplant. Einstellungen und Serververbindung prüfen, dann „Fehlgeschlagene Meldungen erneut senden“ verwenden."
